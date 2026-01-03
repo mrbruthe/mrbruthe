@@ -29,8 +29,8 @@ Currently building **[IGNIXA](#)** — an EdTech platform democratizing **Data &
 ---
 
 ### 📫 Let’s Connect
-- [LinkedIn](https://www.linkedin.com/in/yourprofile](www.linkedin.com/in/perseverance-ebah)  
-- [Twitter/X](https://twitter.com/yourhandle](https://x.com/Mr_Bruth)  
+- [LinkedIn](https://www.linkedin.com/in/perseverance-ebah)  
+- [Twitter/X](https://x.com/Mr_Bruth)  
 
 ---
 
