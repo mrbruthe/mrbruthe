@@ -1,37 +1,71 @@
-# 👋 Hi, I’m Obruthe Ebah  
+# 👋 Hi, I’m Perseverance Ebah
 
-**Data-Driven Founder | AI Product Architect in Training**  
+**Data Scientist · Machine Learning Engineer · Data Engineer**
 
-I design and build scalable systems at the intersection of **Data, AI, and Business**.  
-Currently building **[IGNIXA](#)** — an EdTech platform democratizing **Data & AI education in Africa** through structured learning paths, hands-on projects, and mentorship.  
+I design and build systems that learn, reason, and act from data.
 
----
+My work sits at the intersection of **data engineering, machine learning, applied AI, and financial engineering**, with a growing focus on intelligent systems and computational finance.
 
-### 🚀 What I Do
-- 🛠 Apply **Data Science & Machine Learning** to solve real-world business problems  
-- 📊 Use analytics to drive efficiency, accountability, and smarter decision-making  
-- 🌍 Build human-centered solutions for business, education, and society  
+I’m particularly interested in building end-to-end systems — from data pipelines and modelling to deployment, evaluation, and production workflows.
 
 ---
 
-### 🧰 Tech & Tools
-- **Languages:** Python, SQL, Bash  
-- **Data & AI:** Pandas, NumPy, Matplotlib, Scikit-learn, TensorFlow  
-- **Other:** Git, Linux, Product Design, System Architecture  
+## 🚀 What I Work On
+
+- 🧠 **Machine Learning** — recommendation systems, predictive modelling, deep learning, and applied ML
+- 🏗️ **Data Engineering** — pipelines, databases, data processing, APIs, and production data systems
+- 🤖 **Applied AI** — intelligent agents, memory systems, tool use, reasoning, and autonomous workflows
+- 📈 **Financial Engineering** — quantitative modelling, risk, simulation, and computational finance
 
 ---
 
-### 📌 Current Projects
-- **IGNIXA** → Democratizing Data & AI education in Africa  
-- **Laundry System App** → Automating invoicing, commissions, and reporting  
-- **Restaurant Smart Menu System** → POS + digital ordering integration  
+## 🧰 Tech & Tools
+
+**Languages**  
+Python · SQL · Bash
+
+**Data & Machine Learning**  
+Pandas · NumPy · Scikit-learn · TensorFlow · Matplotlib
+
+**Engineering**  
+Apache (Airflow, Spark, Kafka) · Docker · Git · Linux · APIs · PostgreSQL · ETL/ELT Pipelines · Data Modelling
+
+**Current Areas of Development**  
+Machine Learning Engineering · Data Engineering · Agentic AI · Quantitative Systems
 
 ---
 
-### 📫 Let’s Connect
-- [LinkedIn](https://www.linkedin.com/in/perseverance-ebah)  
-- [Twitter/X](https://x.com/Mr_Bruth)  
+## 📌 Selected Projects
+
+### 🎬 Movie Recommendation System
+End-to-end collaborative filtering system trained on approximately **10 million movie ratings**, progressing from statistical baselines to an optimized SVD recommender.
+
+**Result:** ~0.79 competition RMSE · **29th out of 454 participants**
+
+### 📚 Lumine Reader
+A data engineering pipeline for processing long-form documents into structured, validated text and audio-ready outputs.
+
+### 🌪️ Hurricane Catastrophe Risk Model
+A quantitative risk modelling project using synthetic property exposure data, stochastic simulation, and catastrophe-loss analysis.
+
+### 🤖 Neuraux
+A persistent AI system focused on memory, planning, reasoning, tool use, verification, and autonomous action.
 
 ---
 
-⚡ *Vision:* To design **human-centered solutions** that make businesses smarter, systems more efficient, and education more accessible.  
+## 🎯 Current Focus
+
+My work focuses on building **end-to-end data and intelligent systems** — from data infrastructure and machine learning to evaluation, deployment, and autonomous decision-making.
+
+I’m particularly interested in **applied AI, quantitative systems, intelligent agents, and computational finance**.
+
+---
+
+## 📫 Connect
+
+- [LinkedIn](https://www.linkedin.com/in/perseverance-ebah)
+- [X / Twitter](https://x.com/Mr_Bruth)
+
+---
+
+> **Build systems that learn, reason, and act from data.**
